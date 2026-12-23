@@ -1,0 +1,28 @@
+{
+  "name": "bruma",
+  "version": "0.1.0",
+  "description": "Local-first browser diagnostics and portable evidence",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "test:e2e": "npm run build && playwright test",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@picocss/pico": "^2.1.1",
+    "dexie": "^4.4.7",
+    "fflate": "^0.8.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "private": true
+}

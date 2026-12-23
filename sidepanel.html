@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Bruma Inspector</title>
+  </head>
+  <body>
+    <main class="container">
+      <header class="page-header">
+        <h1>Bruma</h1>
+        <p>Browser inspector</p>
+      </header>
+      <section aria-labelledby="sessions-title">
+        <h2 id="sessions-title">Sessions</h2>
+        <form id="create-session">
+          <label for="session-name">New session</label>
+          <div class="controls">
+            <input id="session-name" placeholder="Session name (optional)" maxlength="120" />
+            <button type="submit">Create</button>
+          </div>
+        </form>
+        <label for="session-select">Active session</label>
+        <select id="session-select"><option value="">No sessions yet</option></select>
+      </section>
+      <section aria-labelledby="capture-title">
+        <h2 id="capture-title">Evidence</h2>
+        <p class="notice">Capture the active website only when requested. Content stays on this device until you export it. Visible text may contain private information.</p>
+        <button id="capture" disabled>Capture current page</button>
+        <p id="feedback" role="status" aria-live="polite"></p>
+        <ul id="captures" aria-label="Captured pages"></ul>
+        <div class="controls">
+          <button id="export" class="secondary" disabled>Export ZIP</button>
+          <button id="delete" class="outline secondary" disabled>Delete session</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/sidepanel.ts"></script>
+  </body>
+</html>

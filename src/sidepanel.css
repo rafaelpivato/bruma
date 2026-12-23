@@ -1,0 +1,15 @@
+:root { --pico-font-size: 95%; }
+main.container { padding: 1.1rem; max-width: 48rem; }
+.page-header { padding: 0 0 .7rem; border-bottom: 1px solid var(--pico-muted-border-color); margin-bottom: 1rem; }
+.page-header h1 { font-size: 1.7rem; margin-bottom: .1rem; letter-spacing: -.04em; }
+.page-header p, .notice { color: var(--pico-muted-color); }
+h2 { font-size: 1rem; margin-bottom: .6rem; }
+section { margin-bottom: 1.4rem; }
+.controls { display: flex; gap: .4rem; align-items: start; flex-wrap: wrap; }
+.controls input { flex: 1; min-width: 11rem; }
+.controls button { flex: 1; width: auto; white-space: nowrap; }
+.notice, #feedback { font-size: .85rem; line-height: 1.45; }
+#captures { padding-left: 0; }
+#captures li { list-style: none; padding: .7rem 0; border-bottom: 1px solid var(--pico-muted-border-color); overflow-wrap: anywhere; }
+#captures small { display: block; color: var(--pico-muted-color); }
+#capture { width: 100%; }

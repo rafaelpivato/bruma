@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Bruma",
+  "version": "0.1.0",
+  "description": "Capture and export local browser diagnostic evidence.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "sidePanel"],
+  "action": { "default_title": "Open Bruma" },
+  "background": { "service_worker": "assets/background.js", "type": "module" },
+  "side_panel": { "default_path": "sidepanel.html" }
+}
